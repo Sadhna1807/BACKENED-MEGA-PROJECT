@@ -2,15 +2,18 @@
   "name": "backened-mega-project",
   "version": "1.0.0",
   "description": "a backened mega project",
+  "type": "module",
   "keywords": [
     "javascript",
     "backened"
   ],
   "license": "ISC",
   "author": "Sadhna OJha",
-  "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon src/index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
   }
 }
